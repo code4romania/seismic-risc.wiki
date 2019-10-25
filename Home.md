@@ -1,0 +1,3 @@
+Welcome to the seismic-risc wiki!
+
+More will follow...

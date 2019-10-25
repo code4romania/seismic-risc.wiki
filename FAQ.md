@@ -1,6 +1,6 @@
-### Why isn't my project running?
+## Why isn't my project running?
 
-**1. The database doesn't exist**
+### 1. The database doesn't exist
 
 ```shell
 django.db.utils.OperationalError: could not connect to server: Connection refused
@@ -14,7 +14,7 @@ could not connect to server: Connection refused
 That's probably because your docker container died along the way or you forgot to turn it back on (I do that all the time).
 To fix this, you can `docker container start postgres-risc`; if you get an error, make sure the docker container was created (`docker ps -a`) and run the steps from the beginning of the [Initial set-up](#initial-set-up).
 
-**2. The database password is wrong**
+### 2. The database password is wrong
 
 ```shell
 django.db.utils.OperationalError: FATAL:  password authentication failed for user "seism"

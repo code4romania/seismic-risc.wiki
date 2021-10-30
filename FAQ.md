@@ -20,7 +20,7 @@ To fix this, you can `docker container start postgres-risc`; if you get an error
 django.db.utils.OperationalError: FATAL:  password authentication failed for user "seism"
 ```
 
-Make sure you're using the right command from the [README](README) and that it matches the `DATABASES`s' `USER` and `PASSWORD` from `settings.py`.
+Make sure you're using the right command from the [README](https://github.com/code4romania/seismic-risc#readme) and that it matches the `DATABASES`s' `USER` and `PASSWORD` from `settings.py`.
 
 ### 3. Cannot install psycopg2
 
